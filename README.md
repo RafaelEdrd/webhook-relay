@@ -1,5 +1,7 @@
 ﻿# Webhook Relay
 
+[![CI](https://github.com/RafaelEdrd/webhook-relay/actions/workflows/ci.yml/badge.svg)](https://github.com/RafaelEdrd/webhook-relay/actions/workflows/ci.yml)
+
 A PostgreSQL-backed webhook delivery service built with Node.js, TypeScript and Fastify.
 
 Webhook Relay receives authenticated events, persists them before acknowledgement and delivers them asynchronously to a configured downstream endpoint.
